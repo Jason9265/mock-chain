@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo build:*)",
+      "Bash(where cargo:*)",
+      "Bash(cargo tree:*)",
+      "Bash(cargo doc:*)",
+      "Bash(grep -E \"pub fn recovery_id|pub fn serialize\" ~/.cargo/registry/src/index.crates.io-*/secp256k1-*/src/ecdsa/recovery.rs)",
+      "Bash(grep:*)",
+      "Bash(ls:*)",
+      "Bash(cargo run:*)",
+      "Bash(curl -s http://localhost:8545/node_info)",
+      "Bash(curl:*)",
+      "Bash(taskkill /F /IM blockchain-node.exe)",
+      "Bash(tasklist)",
+      "Bash(taskkill:*)",
+      "Bash(cargo check:*)",
+      "Bash(./private-chain.exe)",
+      "Bash(./blockchain-node.exe)"
+    ]
+  }
+}
